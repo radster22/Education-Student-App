@@ -1,0 +1,108 @@
+Purpose
+
+The paper presents a framework for creating high-quality, multimodal classroom datasets to advance AI research and development in education. It introduces the EDSI Dataset, developed by the University of Maryland in collaboration with Harvard, Stanford, and RPPL, and funded by the Gates Foundation, Walton Family Foundation, and Chan Zuckerberg Initiative.
+
+1. Context: AI in Education
+
+AI adoption in schools has surged—40% of teachers now use AI tools, and 86% of education organizations integrate generative AI.
+
+However, existing AI models are trained on generic internet data, which lacks education-specific context necessary for supporting teachers and students effectively.
+
+2. The Need for High-Quality Education Data
+
+Prior datasets (e.g., MET Project, NCTE) improved research on teaching but fall short for AI R&D.
+
+Gaps include:
+
+Poor audio capturing student speech.
+
+Lack of transcripts for model training.
+
+Restricted data access due to privacy limitations.
+
+3. The EDSI Dataset Initiative
+
+Goal (2025–2027): Build a benchmark multimodal dataset of classroom teaching for AI R&D.
+
+Key features:
+
+High-quality audio, video, survey, administrative, and classroom artifact data linked together.
+
+Focus on 4th–8th grade math across ~300 teachers from diverse contexts.
+
+Data will be anonymized, open for research, and ethically managed.
+
+4. Expert Interviews (22 Experts, 2025)
+
+Experts from AI, data science, and education advised on:
+
+Dataset design and sampling.
+
+Ethical data collection.
+
+Privacy and dissemination.
+
+5. Use Cases for Multimodal Classroom Data
+
+Teaching & Learning:
+
+Study teacher–student interactions, engagement, pedagogy, and learning outcomes.
+
+Develop better assessments and identify effective instructional practices.
+
+AI & Data Science:
+
+Improve speech recognition (ASR), model benchmarking, and synthetic dataset generation.
+
+Diagnose speech disorders and linguistic bias.
+
+Train models for instructional feedback or student support.
+
+Ethical boundaries: Data should augment, not replace teachers, and serve formative, not evaluative, purposes.
+
+6. Design & Sampling Insights
+
+Balance variation (diversity of classrooms and practices) with statistical power for AI analysis.
+
+Mitigate sampling bias by including geographic, linguistic, and demographic diversity.
+
+Transparently report biases and limitations.
+
+7. Data Collection & Quality
+
+Prioritize contextual variables (lesson intent, demographics, classroom layout, timing, policy context).
+
+Emphasize high-quality audio—especially for small group discussions—over video when resources are limited.
+
+Synchronize multimodal streams (audio, video, transcripts) carefully to reduce occlusion and misalignment.
+
+8. Privacy & Ethics
+
+Privacy must evolve with technology—voice is now considered personally identifiable information (PII).
+
+Obtain clear consent, outline data lifespan, and inform participants of risks.
+
+Anonymize early, separate PII, and consider synthetic datasets to balance access and privacy.
+
+Delete raw data after processing.
+
+9. Dissemination Strategy
+
+Build an active user community early to encourage adoption.
+
+Tiered access levels:
+
+Level 0: De-identified transcripts (open access).
+
+Level 1: Blurred video/masked audio (requires agreement).
+
+Level 2: Raw data (requires IRB + secure server).
+
+Provide workshops, computing infrastructure, and support for varied users (from AI researchers to educators).
+
+Consider competitions, grants, or Kaggle challenges to expand access and engagement.
+
+10. Final Message
+
+High-quality, context-rich, ethically managed education data are essential to realize AI’s promise in improving learning.
+The EDSI project seeks to democratize access, advance educational research, and enable responsible AI innovation that supports, rather than replaces, human teaching.

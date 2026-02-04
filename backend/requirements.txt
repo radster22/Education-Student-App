@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+openai
+pydantic
+requests
+sentence-transformers
+faiss-cpu
+langchain
+langchain-text-splitters
+pdfplumber
+PyPDF2
+numpy
+tqdm
+python-dotenv
